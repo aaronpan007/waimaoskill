@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+sources/
+output/
+*.csv
+config.json
+profile.json
+profile.md
+.env
+.agents/
+skills-lock.json

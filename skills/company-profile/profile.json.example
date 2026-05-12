@@ -1,0 +1,47 @@
+{
+  "company_name": "",
+  "one_line_intro": "",
+  "full_intro": "",
+  "location": "",
+  "industry": "",
+  "established": "",
+  "scale": "",
+  "website": "",
+  "products": [],
+  "core_competencies": [],
+  "certifications": [],
+  "target_customer_types": [],
+  "case_studies": [],
+  "unique_selling_points": [],
+  "customer_matching_guide": [],
+  "cooperation_models": [],
+  "english_profile": {
+    "company_name": "",
+    "one_line_intro": "",
+    "full_intro": "",
+    "products": [],
+    "case_studies": []
+  },
+  "boundaries": {
+    "claims_we_can_make": [],
+    "claims_we_cannot_make": [],
+    "sensitive_topics": []
+  },
+  "metadata": {
+    "pipeline_version": "beta2-skill",
+    "crawl_status": "",
+    "website_access_status": "",
+    "source_quality": "",
+    "completeness_score": 0,
+    "completeness_breakdown": {},
+    "missing_items": [],
+    "evidence_pages_count": 0,
+    "evidence_warnings": [],
+    "source_urls": [],
+    "source_documents": [],
+    "profile_completeness": 0,
+    "notes": "",
+    "created_at": "",
+    "updated_at": ""
+  }
+}
